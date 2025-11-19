@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Branding version="1.0">
+    <!-- Application Identity -->
+    <Application>QnionCAD</Application>
+    <WindowTitle>QnionCAD - AI-Enhanced Precision CAD</WindowTitle>
+    <ExeName>QnionCAD</ExeName>
+    <ExeVendor>Qnion</ExeVendor>
+    <ExeVersion>1.2</ExeVersion>
+
+    <!-- Copyright and URLs -->
+    <CopyrightInfo>Copyright (c) 2025 Qnion Team. Based on FreeCAD.</CopyrightInfo>
+    <MaintainerUrl>https://github.com/YourUsername/QnionCAD</MaintainerUrl>
+    <BuildRepositoryURL>https://github.com/YourUsername/QnionCAD</BuildRepositoryURL>
+
+    <!-- Version Information -->
+    <BuildVersionMajor>1</BuildVersionMajor>
+    <BuildVersionMinor>2</BuildVersionMinor>
+    <BuildVersionPoint>0</BuildVersionPoint>
+    <BuildVersionSuffix>dev</BuildVersionSuffix>
+
+    <!-- Visual Assets -->
+    <WindowIcon>qnioncad.svg</WindowIcon>
+    <ProgramLogo>qnioncad.svg</ProgramLogo>
+    <ProgramIcons>Icons/</ProgramIcons>
+    <SplashScreen>qnioncad-splash.svg</SplashScreen>
+    <AboutImage>qnioncad-about.svg</AboutImage>
+
+    <!-- Splash Screen Configuration -->
+    <SplashAlignment>bottom|left</SplashAlignment>
+    <SplashTextColor>#2E5C8A</SplashTextColor>
+    <SplashInfoColor>#5B9BD5</SplashInfoColor>
+    <SplashWarningColor>#FF6B6B</SplashWarningColor>
+    <SplashInfoFont>Arial,14,-1,5,50,0,0,0,0,0</SplashInfoFont>
+    <SplashInfoPosition>10,370</SplashInfoPosition>
+
+    <!-- UI Configuration -->
+    <StyleSheet>FreeCAD Light.qss</StyleSheet>
+    <DesktopFileName>qnioncad</DesktopFileName>
+    <StartWorkbench>PartDesignWorkbench</StartWorkbench>
+    <NavigationStyle>CAD</NavigationStyle>
+
+    <!-- User Settings -->
+    <AppDataSkipVendor>false</AppDataSkipVendor>
+    <UserParameterTemplate>QnionCAD_Light.cfg</UserParameterTemplate>
+</Branding>
